@@ -1,6 +1,6 @@
 import { useState } from 'react'
 
-const TELEGRAM_URL = 'https://t.me/+4Q5ZWr8xyhljZmI0'
+const TELEGRAM_URL = 'https://telegram.me/+4Q5ZWr8xyhljZmI0'
 
 // ── Telegram SVG icon ──────────────────────────────────────────────────────
 function TelegramIcon({ size = 20 }) {
